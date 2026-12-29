@@ -1,21 +1,49 @@
 
 # Hi 👋, I'm Kiran Parmar
 
-### 🚀 About Me
-- 🎓 I'm a Software Engineer
-- 💻 I'm interested in Web Development
-- 🌱 Currently learning DevOps
-- 🎯 Goal: Become a Full Stack Developer
+### 💻 Software Engineer | Laravel & Vue.js Developer
 
-### 🛠️ Skills & Technologies
-- Frontend: HTML, CSS, JavaScript, VueJS
-- Backend: PHP, Laravel
-- Database: MySQL, MongoDB
-- Tools: Git, GitHub, VS Code
+I'm a passionate Software Engineer who enjoys building scalable, efficient, and user-friendly web applications.
 
-### 📫 Connect With Me
-- LinkedIn: Your LinkedIn URL
+- 🔭 Working with **Laravel & Vue.js**
+- 🌱 Currently learning **DevOps, AWS, Docker & CI/CD**
+- 💡 Interested in Backend Development, Frontend Development and Cloud Technologies
+- 👨‍💻 Passionate about writing clean, maintainable code
+- 🎯 Always learning and exploring new technologies
+
+### 🛠️ Tech Stack
+
+**Backend Development**
+- PHP
+- Laravel
+- Magento
+- RESTful APIs
+
+**Frontend Development**
+- Vue.js
+- JavaScript
+- HTML5
+
+**Database**
+- MySQL
+- MongoDB
+
+**DevOps & Tools**
+- Git & GitHub
+- Docker
+- AWS
+- Linux
+- CI/CD
+
+### 📌 What I'm Currently Learning
+- AWS Cloud Services
+- Docker & Containerization
+- GitHub Actions
+- CI/CD Pipelines
+- Deployment & Server Management
+
+### 🤝 Connect With Me
 - Email: kirankumarparmar97@gmail.com
 
 ### ⚡ Fun Fact
-I love learning new technologies and building projects!
+I love turning ideas into real-world applications!
