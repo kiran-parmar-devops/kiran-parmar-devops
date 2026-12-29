@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**kiran-parmar-devops/kiran-parmar-devops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Kiran Parmar
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🎓 I'm a Software Engineer
+- 💻 I'm interested in Web Development
+- 🌱 Currently learning DevOps
+- 🎯 Goal: Become a Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Technologies
+- Frontend: HTML, CSS, JavaScript, VueJS
+- Backend: PHP, Laravel
+- Database: MySQL, MongoDB
+- Tools: Git, GitHub, VS Code
+
+### 📫 Connect With Me
+- LinkedIn: Your LinkedIn URL
+- Email: kirankumarparmar97@gmail.com
+
+### ⚡ Fun Fact
+I love learning new technologies and building projects!
